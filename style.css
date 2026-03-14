@@ -1,0 +1,76 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+    color: #1f2937;
+    transition: all 0.3s ease;
+}
+
+header {
+    background: linear-gradient(90deg, #4ade80, #16a34a);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #16a34a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover { background: #22c55e; border-radius: 8px; }
+
+.container {
+    padding: 20px;
+}
+
+button {
+    background: #16a34a;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover { background: #22c55e; }
+
+input, select, textarea {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    margin-bottom: 15px;
+    outline: none;
+    width: 100%;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 32px rgba(0,0,0,0.15);
+}
+
+/* Dark Theme */
+.dark-theme { background: #222; color: #ddd; }
+.dark-theme header { background: #555; }
+.dark-theme nav { background: #444; }
+.dark-theme nav a:hover { background: #666; }
+.dark-theme .card { background: #333; color: #eee; }
+.dark-theme input, .dark-theme select, .dark-theme textarea { background: #555; color: #eee; border: 1px solid #777; }

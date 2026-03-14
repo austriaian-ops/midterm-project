@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Take a Quiz</h1>
+    <button id="themeToggle">🌙 Toggle Theme</button>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resources.html">Resources</a>
+    <a href="quiz.html">Quiz</a>
+</nav>
+
+<div class="container">
+    <h2>Select a Subject</h2>
+    <select id="subjectSelect">
+        <option value="">-- Choose Subject --</option>
+        <option value="Math">Math</option>
+        <option value="Science">Science</option>
+        <option value="Language">Language</option>
+        <option value="Self-Development">Self-Development</option>
+    </select>
+
+    <div id="quizContainer"></div>
+    <button id="submitQuiz">Submit Quiz</button>
+    <div id="quizResult"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
